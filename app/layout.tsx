@@ -5,6 +5,7 @@ import CookieNotice from "@/components/legal/CookieNotice";
 import FirstRunExperience from "@/components/onboarding/FirstRunExperience";
 import DesignFrame from "@/components/design/DesignFrame";
 import SignedInToast from "@/components/feedback/SignedInToast";
+import ScreenLoader from "@/components/feedback/ScreenLoader";
 import "./product-design.css";
 import { appearanceBootScript } from "@/lib/theme/appearance";
 
@@ -90,6 +91,7 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: appearanceBootScript }} />
       </head>
       <body className="min-h-full flex flex-col bg-ink text-bone">
+        <ScreenLoader />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
